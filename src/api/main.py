@@ -33,7 +33,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
 class CandidateResponse(BaseModel):
     """Response model for explosion candidates."""
     symbol: str
