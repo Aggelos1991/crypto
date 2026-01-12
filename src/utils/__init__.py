@@ -1,0 +1,3 @@
+"""
+Crypto Explosion Detector
+"""
